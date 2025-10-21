@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #1284ee;
+    color: #fff;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header nav a {
+    color: #fff;
+    margin-left: 1rem;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    color: #0400ff;
+}
+
+.logo{
+    color: #fff;
+    text-decoration: none;
+}
+
+main {
+    padding: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Cabeçalho */
+table thead {
+  background-color: #f4f6f8;
+}
+
+table th {
+  text-align: left;
+  padding: 1rem;
+  font-weight: 600;
+  color: #000000;
+  font-size: 0.95rem;
+  border-bottom: 2px solid #eee;
+}
+
+/* Linhas */
+table td {
+  padding: 1rem;
+  color: #000000;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 1rem;
+}
+
+/* Efeito ao passar o mouse */
+table tbody tr:hover {
+  background-color: #f9fafb;
+  transition: 0.2s ease;
+}
+
+/* Centralizar texto quando não há dados */
+table td[colspan] {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: #0d7004;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 1rem;
+}
+
+.btn-delete{
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: #ff0505;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 1rem;
+}
+
+
+form label {
+    display: block;
+    margin-top: 1rem;
+}
+
+form input, form select, form button {
+    display: block;
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.2rem;
+}
+
+footer {
+    background: #1284ee;
+    color: #fff;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

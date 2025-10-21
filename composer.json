@@ -1,0 +1,19 @@
+{
+  "name": "diego/mygarage",
+  "description": "Sistema CRUD de carros feito em PHP com MVC",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "App/",
+      "Core\\": "Core/",
+      "Config\\": "Config/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Diego"
+    }
+  ]
+}
