@@ -3,8 +3,6 @@
 <p align="center">
  <a href="#sobre">Sobre</a> • 
  <a href="#tecnologias">Tecnologias</a> • 
- <a href="#como-rodar">Como Rodar</a> • 
- <a href="#preview">Preview</a>
 </p>
 
 <p align="center">
