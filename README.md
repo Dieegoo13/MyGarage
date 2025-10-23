@@ -33,6 +33,11 @@ O foco foi aplicar boas práticas de organização de código, conexão segura c
 </div>
 
 <div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" width="30px" />
+  <span>Composer</span>
+</div>
+
+<div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="30px" />
   <span>PHP 8+</span>
 </div>
